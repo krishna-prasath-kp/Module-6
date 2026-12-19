@@ -60,4 +60,3 @@ ob1 is less than ob2
 
 The `<` operator was overloaded using the special method `__lt__()` in class `A`. When `ob1 < ob2` was evaluated, Python called `ob1.__lt__(ob2)`, which compared the values 2 and 3 and returned `"ob1 is less than ob2"`. This demonstrates **operator overloading** in Python.
 
-**Note:** `__lt__()` normally returns `True` or `False`. Here it returns a string, which is why `print()` shows the message directly.
