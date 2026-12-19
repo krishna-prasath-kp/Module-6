@@ -52,4 +52,3 @@ Breadth: 5
 
 The class `Rectangle` was created with the private variables `__length` and `__breadth`. They were initialized in the constructor and printed from inside the class, so access worked correctly. This demonstrates **encapsulation** in Python.
 
-**Note:** Private members cannot be accessed directly from outside the class. Trying `print(rect.__length)` raises an `AttributeError`, because Python renames the variable internally to `_Rectangle__length` (name mangling).
